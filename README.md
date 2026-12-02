@@ -186,6 +186,19 @@ python -m pytest -q
 
 Use the interpreter from your virtual environment in the commands above. Tests use temporary databases; they do not reset your study history. The core engine and storage tests also run with Python's standard unittest runner.
 
+## Contributing
+
+Contributions that improve the study experience, documentation, or reliability are welcome.
+
+Contributor: [Harsh Verma](https://github.com/Harsh-Verma-01)
+
+1. Fork the repository and create a branch for one focused change.
+2. Keep catalogue notes accurate and preserve the app's local-first behavior and saved study history.
+3. Run the tests using the commands in [Run the tests](#run-the-tests).
+4. In your pull request, summarize the change and include the validation you ran.
+
+Leave local environments, caches, and study databases out of commits. The repository's `.gitignore` lists these generated files and folders.
+
 ## References
 
 Topic references are recorded in each subject JSON file and shown in the app. Implementation references:
