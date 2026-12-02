@@ -188,6 +188,8 @@ Use the interpreter from your virtual environment in the commands above. Tests u
 
 Contributions that improve the study experience, documentation, or reliability are welcome.
 
+Contributor: [Harsh Verma](https://github.com/Harsh-Verma-01)
+
 1. Fork the repository and create a branch for one focused change.
 2. Keep catalogue notes accurate and preserve the app's local-first behavior and saved study history.
 3. Run the tests using the commands in [Run the tests](#run-the-tests).
